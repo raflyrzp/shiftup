@@ -1,0 +1,69 @@
+.hero-small {
+  background: url("../../images/hero/case-studies.jpg") no-repeat center/cover;
+}
+
+.case-list {
+  padding: 80px 50px;
+  background: #f9f9f9;
+}
+
+.case-item {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 80px;
+}
+
+.case-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.case-image {
+  flex: 1;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.case-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.case-item:hover .case-image img {
+  transform: scale(1.05);
+}
+
+.case-text {
+  flex: 1;
+}
+
+.case-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+.case-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: var(--text-secondary);
+}
+
+.btn-showcase {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-showcase:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+}

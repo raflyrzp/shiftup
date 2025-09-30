@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShiftUp</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles/base.css" />
+    <link rel="stylesheet" href="assets/styles/layout.css" />
+    <link rel="stylesheet" href="assets/styles/components.css" />
+    <link rel="stylesheet" href="assets/styles/pages/home.css" />
+    <link rel="stylesheet" href="assets/styles/responsive.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <div class="logo">
+        <a href="index.html">
+          <img src="assets/images/logo/logo-navbar.png" alt="ShiftUp Logo" />
+        </a>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-big">
+      <div class="hero-container">
+        <h1>Where innovation meets elevation</h1>
+        <p>
+          Explore the websites we've built, modern, scalable, and designed to
+          elevate businesses.
+        </p>
+      </div>
+    </section>
+
+    <section id="case-study" class="case-study">
+      <h2 class="case-title">Our Works</h2>
+      <p class="section-desc">
+        Take a look at some of our featured projects that highlight our design
+        and development expertise.
+      </p>
+
+      <section class="case-list">
+        <div class="container">
+          <div class="case-item">
+            <div class="case-image">
+              <img
+                src="assets/images/showcase/amazon.png"
+                alt="Amazon website showcase"
+              />
+            </div>
+            <div class="case-text">
+              <h2>Amazon</h2>
+              <p>
+                The world's leading multinational e-commerce and cloud computing
+                company.
+              </p>
+              <a
+                href="https://www.amazon.com"
+                target="_blank"
+                class="btn-showcase"
+                >View Website</a
+              >
+            </div>
+          </div>
+
+          <div class="case-item reverse">
+            <div class="case-image">
+              <img
+                src="assets/images/showcase/icp-hub.png"
+                alt="ICP Hub website showcase"
+              />
+            </div>
+            <div class="case-text">
+              <h2>ICP-Hub</h2>
+              <p>
+                An ecosystem for developers and entrepreneurs on the Internet
+                Computer Protocol.
+              </p>
+              <a
+                href="https://icp.hub.org/"
+                target="_blank"
+                class="btn-showcase"
+                >View Website</a
+              >
+            </div>
+          </div>
+
+          <div class="case-item">
+            <div class="case-image">
+              <img
+                src="assets/images/showcase/apple.png"
+                alt="Apple website showcase"
+              />
+            </div>
+            <div class="case-text">
+              <h2>Apple</h2>
+              <p>
+                A global leader in consumer electronics, software, and online
+                services.
+              </p>
+              <a
+                href="https://www.apple.com"
+                target="_blank"
+                class="btn-showcase"
+                >View Website</a
+              >
+            </div>
+          </div>
+          <div class="case-more">
+            <a href="case-studies.html" class="btn-more">More Projects</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing-section">
+      <h2>Our Pricing Packages</h2>
+      <div class="pricing-list">
+        <div class="pricing-card">
+          <h3>Basic</h3>
+          <p class="price">Rp 2.500.000</p>
+          <ul>
+            <li>1 Website Company Profile</li>
+            <li>Responsive Design</li>
+            <li>Free 1 Year Hosting</li>
+            <li>Basic Support</li>
+          </ul>
+          <a href="basic-pricing.html" class="btn btn-primary">Choose Basic</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Standard</h3>
+          <p class="price">Rp 5.000.000</p>
+          <ul>
+            <li>Website E-Commerce</li>
+            <li>Responsive & Modern Design</li>
+            <li>Payment Gateway Integration</li>
+            <li>Priority Support</li>
+          </ul>
+          <a href="standard-pricing.html" class="btn btn-primary"
+            >Choose Standard</a
+          >
+        </div>
+
+        <div class="pricing-card">
+          <h3>Premium</h3>
+          <p class="price">Rp 10.000.000</p>
+          <ul>
+            <li>Custom Web Application</li>
+            <li>Advanced Security</li>
+            <li>Dedicated Server</li>
+            <li>Full Support & Maintenance</li>
+          </ul>
+          <a href="premium-pricing.html" class="btn btn-primary"
+            >Choose Premium</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <p>
+        Fill out the form below and we'll get back to you as soon as possible.
+      </p>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <textarea
+            name="message"
+            rows="6"
+            placeholder="Your Message"
+            required
+          ></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 ShiftUp. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

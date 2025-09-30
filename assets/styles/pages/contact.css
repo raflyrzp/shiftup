@@ -1,0 +1,82 @@
+.hero-small {
+  background: url("../../images/hero/contact.jpg") no-repeat center center/cover;
+}
+
+.contact-info {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.contact-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: var(--primary);
+}
+
+.info-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.info-card {
+  flex: 1 1 250px;
+  background: var(--bg-gray);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.info-card h3 {
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+/* Contact Form */
+.contact {
+  background: var(--bg-gray);
+}
+.contact-form {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.contact-form h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+.contact-form form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.contact-form button {
+  padding: 15px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: var(--secondary);
+}

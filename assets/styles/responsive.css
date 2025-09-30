@@ -1,0 +1,85 @@
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+@media (max-width: 900px) {
+  .hamburger {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-out;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  nav ul li {
+    border-bottom: 1px solid #eee;
+  }
+  nav ul li a {
+    display: block;
+    padding: 15px;
+  }
+
+  #menu-toggle:checked ~ nav {
+    max-height: 300px;
+    transition: max-height 0.3s ease-in;
+  }
+
+  .portfolio-item,
+  .portfolio-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+  .portfolio-text {
+    margin-top: 20px;
+  }
+
+  .showcase-item,
+  .showcase-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+  .showcase-text {
+    margin-top: 20px;
+  }
+
+  .case-item,
+  .case-item.reverse {
+    flex-direction: column !important;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .case-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .case-text p {
+    font-size: 0.95rem;
+  }
+
+  .btn-showcase {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+}

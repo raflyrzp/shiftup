@@ -1,0 +1,98 @@
+.pricing {
+  background: var(--bg-gray);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+.pricing-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--bg-light);
+  padding: 50px 30px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+}
+
+.pricing-card h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+}
+
+.pricing-card .price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.features-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bg-gray);
+  color: var(--text-secondary);
+}
+
+.order-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-form input,
+.order-form textarea {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.order-form button {
+  padding: 15px;
+  border: none;
+  background: var(--primary);
+  color: var(--text-light);
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.order-form button:hover {
+  background: var(--primary-dark);
+  box-shadow: var(--shadow-md);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: var(--primary);
+  background-color: white;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 2px solid var(--primary);
+  transition: background 0.3s, color 0.3s;
+}
+
+.back-btn:hover {
+  color: white;
+  background: var(--primary);
+}

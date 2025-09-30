@@ -1,0 +1,75 @@
+.hero-small {
+  background: url("../../images/hero/about.jpg") no-repeat center center/cover;
+}
+
+.about-section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.about-section p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.logo-philosophy {
+  background: var(--bg-gray);
+}
+
+.logo-image {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.name-philosophy {
+  background: var(--bg-gradient);
+  color: var(--text-dark);
+}
+
+.motto {
+  font-style: italic;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--secondary);
+}
+
+.since {
+  background: var(--bg-gray);
+}
+
+.values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.value-card {
+  flex: 1 1 250px;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.value-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.value-card p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}

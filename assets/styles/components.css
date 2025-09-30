@@ -1,0 +1,168 @@
+/* Nav */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--primary);
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* HERO */
+.hero-small {
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+  position: relative;
+}
+
+.hero-big {
+  color: #fff;
+  text-align: center;
+  padding: 280px 20px;
+  position: relative;
+}
+
+.hero-big::after,
+.hero-small::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 9;
+}
+
+.hero-small h1,
+.hero-big h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-small p,
+.hero-big p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  background: var(--bg-light);
+  flex: 1 1 250px;
+  max-width: 300px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+.card h3 {
+  color: var(--primary);
+}
+
+/* Contact Form */
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1px solid var(--primary);
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+.contact-form button {
+  background: var(--primary);
+  color: var(--text-light);
+  border: none;
+  padding: 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.contact-form button:hover {
+  background: var(--primary-dark);
+}
+
+.reverse {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+/* CTA */
+.cta {
+  padding: 60px 40px;
+  text-align: center;
+  background: var(--primary);
+  color: var(--text-light);
+}
+
+.cta h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.cta p {
+  margin-bottom: 25px;
+  font-size: 1rem;
+}
+
+.cta a {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #fff;
+  color: var(--primary);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta a:hover {
+  background: var(--primary-dark);
+  color: #fff;
+}
